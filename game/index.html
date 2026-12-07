@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Light of Tanjung Senja — a point and click tale</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1026; height: 100%; overflow: hidden; }
+  #stage { position: relative; width: 1280px; height: 800px; margin: 0 auto; }
+  canvas { display: block; width: 1280px; height: 800px; cursor: none; }
+  #verb {
+    position: absolute; pointer-events: none; display: none;
+    font: 600 15px/1.2 Georgia, serif; color: #ffe9a8;
+    background: rgba(10, 14, 38, 0.85); border: 1px solid #c9a86a;
+    border-radius: 6px; padding: 4px 9px; white-space: nowrap;
+    transform: translate(18px, 14px); z-index: 5;
+  }
+  #help {
+    position: absolute; left: 10px; top: 6px; z-index: 4;
+    font: 12px/1.4 Georgia, serif; color: rgba(255, 233, 168, 0.75);
+    text-shadow: 0 1px 2px #000; pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="verb"></div>
+  <div id="help">Click to walk &amp; act &middot; 1&ndash;3 pick an inventory item &middot; Tab cycles hotspots &middot; M mute</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
