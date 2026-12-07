@@ -1,8 +1,8 @@
 # The Last Light of Tanjung Senja
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c5cff)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
-[![make.fun competition](https://img.shields.io/badge/make.fun-competition-00b894)](https://make.fun/api/competitions/best-point-and-click-game-20261206-2000)
-[![make.fun](https://img.shields.io/badge/made%20for-make.fun-f4a259)](https://make.fun)
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/viseweb3/best-point-and-click-game-20261206-2000/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/viseweb3/best-point-and-click-game-20261206-2000/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
 
 A complete, original point-and-click adventure that runs offline in a desktop
 browser from static files — no network requests, no build step, keyboard and
